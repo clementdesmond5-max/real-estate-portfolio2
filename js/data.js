@@ -57,7 +57,7 @@ window.HAVEN_PROPERTIES = [
       initials: 'AN',
     },
     images: [
-      'assets/images/prop-ajah-terrace.jpg',
+      'assets/images/prop-lekki-duplex.jpg',
       'assets/images/interior-kitchen.jpg',
       'assets/images/interior-living.jpg',
     ],
@@ -129,7 +129,7 @@ window.HAVEN_PROPERTIES = [
       initials: 'FB',
     },
     images: [
-      'assets/images/prop-ikoyi-villa.jpg',
+      'assets/images/prop-ikeja-mansion.jpg',
       'assets/images/interior-living.jpg',
       'assets/images/interior-kitchen.jpg',
     ],
