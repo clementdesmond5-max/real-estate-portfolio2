@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Properties in Lagos | Haven Properties</title>
+    <meta
+      name="description"
+      content="Browse and filter luxury properties for sale and rent across Ikoyi, Victoria Island, Lekki, Ikeja, Ajah, and Surulere."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a href="index.html" class="brand-logo" aria-label="Haven Properties Home">
+          <svg class="brand-logo__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect width="40" height="40" rx="8" fill="#0B192C" />
+            <path d="M10 28V16L20 9L30 16V28H24V20H16V28H10Z" stroke="#D4AF37" stroke-width="2" />
+            <rect x="18.5" y="22" width="3" height="6" fill="#D4AF37" />
+          </svg>
+          <span class="brand-logo__text">
+            <span class="brand-logo__name">HAVEN PROPERTIES</span>
+            <span class="brand-logo__tag">Lagos • Nigeria</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="properties.html" class="is-active">Properties</a>
+          <a href="list-property.html">List a Property</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="list-property.html" class="btn btn--gold btn--sm">List Property</a>
+        </div>
+
+        <button
+          id="navToggle"
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobileMenu" class="mobile-menu">
+        <div class="mobile-menu__links">
+          <a href="index.html">Home</a>
+          <a href="properties.html" class="is-active">Properties</a>
+          <a href="list-property.html">List a Property</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Lagos Portfolio</span>
+          <h1 class="page-hero__title">Browse Properties</h1>
+          <p class="page-hero__sub">
+            Filter properties by neighbourhood, keyword, property type, sale or rental status,
+            Naira price range, and bedroom count.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <!-- Multi-Criteria Filter Panel -->
+          <section class="filter-panel" aria-label="Filter properties">
+            <div class="form-field" style="margin-bottom: 1rem;">
+              <label for="filterKeyword">Search by Keyword</label>
+              <input
+                id="filterKeyword"
+                type="search"
+                class="form-control"
+                placeholder="Search by title, street, Ikoyi, Lekki, pool, office..."
+              />
+            </div>
+            <div class="filter-panel__grid">
+              <div class="form-field">
+                <label for="filterLocation">Location</label>
+                <select id="filterLocation" class="form-control">
+                  <option value="">All Locations</option>
+                  <option value="Ikoyi">Ikoyi</option>
+                  <option value="Victoria Island">Victoria Island</option>
+                  <option value="Lekki">Lekki</option>
+                  <option value="Ikeja">Ikeja</option>
+                  <option value="Ajah">Ajah</option>
+                  <option value="Surulere">Surulere</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="filterType">Property Type</label>
+                <select id="filterType" class="form-control">
+                  <option value="">All Types</option>
+                  <option value="Detached Duplex">Detached Duplex</option>
+                  <option value="Apartment">Apartment</option>
+                  <option value="Terrace">Terrace</option>
+                  <option value="Commercial">Commercial</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="filterStatus">For Sale or Rent</label>
+                <select id="filterStatus" class="form-control">
+                  <option value="">All Statuses</option>
+                  <option value="For Sale">For Sale</option>
+                  <option value="For Rent">For Rent</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="filterMinPrice">Minimum Price (₦)</label>
+                <select id="filterMinPrice" class="form-control">
+                  <option value="">No Minimum</option>
+                  <option value="5000000">₦5,000,000</option>
+                  <option value="20000000">₦20,000,000</option>
+                  <option value="50000000">₦50,000,000</option>
+                  <option value="100000000">₦100,000,000</option>
+                  <option value="300000000">₦300,000,000</option>
+                  <option value="500000000">₦500,000,000</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="filterMaxPrice">Maximum Price (₦)</label>
+                <select id="filterMaxPrice" class="form-control">
+                  <option value="">No Maximum</option>
+                  <option value="25000000">₦25,000,000</option>
+                  <option value="75000000">₦75,000,000</option>
+                  <option value="200000000">₦200,000,000</option>
+                  <option value="500000000">₦500,000,000</option>
+                  <option value="900000000">₦900,000,000</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="filterBedrooms">Bedrooms (Minimum)</label>
+                <select id="filterBedrooms" class="form-control">
+                  <option value="">Any Bedrooms</option>
+                  <option value="1">1+ Bedrooms</option>
+                  <option value="2">2+ Bedrooms</option>
+                  <option value="3">3+ Bedrooms</option>
+                  <option value="4">4+ Bedrooms</option>
+                  <option value="5">5+ Bedrooms</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="filter-panel__actions">
+              <div style="display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;">
+                <button id="resetFiltersBtn" type="button" class="btn btn--outline btn--sm">
+                  Reset All Filters
+                </button>
+                <label style="display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.88rem; font-weight: 600; color: var(--navy-900); cursor: pointer;">
+                  <input id="filterSavedOnly" type="checkbox" />
+                  Saved Shortlist Only (♥)
+                </label>
+              </div>
+              <div style="display: flex; align-items: center; gap: 0.65rem;">
+                <label for="sortBy" style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">
+                  Sort by:
+                </label>
+                <select id="sortBy" class="form-control" style="width: auto; padding: 0.5rem 0.8rem;">
+                  <option value="default">Featured Order</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <div class="results-bar">
+            <p id="resultsCount" style="font-weight: 600; color: var(--navy-900);"></p>
+          </div>
+
+          <div id="listingsGrid" class="properties-grid"></div>
+
+          <div id="emptyState" class="empty-state" hidden>
+            <h2 style="font-family: var(--font-display); margin-bottom: 0.5rem;">No Matching Properties</h2>
+            <p class="section-subtitle" style="margin-bottom: 1.25rem;">
+              Try broadening your budget, location, or bedroom filters.
+            </p>
+            <button id="emptyResetBtn" type="button" class="btn btn--primary">Reset Filters</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="padding-top: 0; border-top: none;">
+          <p>© 2026 Haven Properties. All rights reserved.</p>
+          <div style="display: flex; gap: 1.25rem;">
+            <a href="index.html">Home</a>
+            <a href="list-property.html">List a Property</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/properties.js"></script>
+  </body>
+</html>

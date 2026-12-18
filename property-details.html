@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Property Details | Haven Properties</title>
+    <meta
+      name="description"
+      content="View detailed specifications, photos, amenities, and agent contact options for this Haven Properties listing."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a href="index.html" class="brand-logo" aria-label="Haven Properties Home">
+          <svg class="brand-logo__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect width="40" height="40" rx="8" fill="#0B192C" />
+            <path d="M10 28V16L20 9L30 16V28H24V20H16V28H10Z" stroke="#D4AF37" stroke-width="2" />
+            <rect x="18.5" y="22" width="3" height="6" fill="#D4AF37" />
+          </svg>
+          <span class="brand-logo__text">
+            <span class="brand-logo__name">HAVEN PROPERTIES</span>
+            <span class="brand-logo__tag">Lagos • Nigeria</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="properties.html" class="is-active">Properties</a>
+          <a href="list-property.html">List a Property</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="properties.html" class="btn btn--outline btn--sm">All Listings</a>
+        </div>
+
+        <button
+          id="navToggle"
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobileMenu" class="mobile-menu">
+        <div class="mobile-menu__links">
+          <a href="index.html">Home</a>
+          <a href="properties.html" class="is-active">Properties</a>
+          <a href="list-property.html">List a Property</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" class="section" style="padding-top: 2.5rem;">
+      <div class="container">
+        <a href="properties.html" class="back-link">← Back to All Listings</a>
+
+        <div id="propertyDetailsRoot" class="details-layout">
+          <div>
+            <div class="gallery-main">
+              <img id="detailMainImg" src="" alt="Property main photograph" />
+            </div>
+            <div id="detailThumbs" class="gallery-thumbs"></div>
+
+            <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 0.6rem;">
+              <span id="detailStatus" class="badge badge--status"></span>
+              <span id="detailTypeBadge" class="badge badge--demo"></span>
+            </div>
+
+            <h1 id="detailTitle" class="section-title" style="margin-bottom: 0.4rem;"></h1>
+            <p id="detailAddress" style="color: var(--text-muted); margin-bottom: 0.75rem;"></p>
+            <div id="detailPrice" style="font-size: 1.85rem; font-weight: 700; color: var(--navy-900);"></div>
+
+            <div class="specs-grid">
+              <div>
+                <div class="spec-item__label">Bedrooms</div>
+                <div id="detailBeds" class="spec-item__value"></div>
+              </div>
+              <div>
+                <div class="spec-item__label">Bathrooms</div>
+                <div id="detailBaths" class="spec-item__value"></div>
+              </div>
+              <div>
+                <div class="spec-item__label">Property Size</div>
+                <div id="detailSize" class="spec-item__value"></div>
+              </div>
+              <div>
+                <div class="spec-item__label">Parking</div>
+                <div id="detailParking" class="spec-item__value"></div>
+              </div>
+            </div>
+
+            <h2 style="font-family: var(--font-display); font-size: 1.45rem; margin-bottom: 0.65rem;">
+              Property Overview
+            </h2>
+            <p id="detailDescription" style="color: var(--text-secondary); margin-bottom: 2rem;"></p>
+
+            <h2 style="font-family: var(--font-display); font-size: 1.45rem;">
+              Features & Amenities
+            </h2>
+            <ul id="detailAmenities" class="amenities-list"></ul>
+          </div>
+
+          <!-- Sidebar: Agent & Inquiry Form -->
+          <aside class="sidebar-card">
+            <div class="agent-box">
+              <div id="agentInitials" class="agent-avatar">HP</div>
+              <div>
+                <div id="agentName" style="font-weight: 700; color: var(--navy-900);"></div>
+                <div id="agentRole" style="font-size: 0.85rem; color: var(--text-muted);"></div>
+              </div>
+            </div>
+
+            <div style="display: grid; gap: 0.65rem; margin-bottom: 1.5rem;">
+              <button id="contactAgentBtn" type="button" class="btn btn--primary btn--block">
+                Contact Agent
+              </button>
+              <a
+                id="detailWhatsappBtn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--whatsapp btn--block"
+              >
+                WhatsApp Inquiry
+              </a>
+              <button id="detailSaveBtn" type="button" class="btn btn--outline btn--block" aria-pressed="false">
+                ♡ Save Property
+              </button>
+            </div>
+
+            <h3 style="font-family: var(--font-display); font-size: 1.25rem; margin-bottom: 0.9rem;">
+              Schedule a Viewing
+            </h3>
+
+            <form class="form-stack" data-haven-inquiry-form novalidate>
+              <div class="form-field">
+                <label for="inquiryName">Full Name</label>
+                <input id="inquiryName" name="name" type="text" class="form-control" required />
+                <span class="form-error" data-error-for="name"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="inquiryEmail">Email Address</label>
+                <input id="inquiryEmail" name="email" type="email" class="form-control" required />
+                <span class="form-error" data-error-for="email"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="inquiryPhone">Phone Number</label>
+                <input id="inquiryPhone" name="phone" type="tel" class="form-control" placeholder="+234..." required />
+                <span class="form-error" data-error-for="phone"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="inquiryMessage">Message</label>
+                <textarea id="inquiryMessage" name="message" rows="4" class="form-control" required></textarea>
+                <span class="form-error" data-error-for="message"></span>
+              </div>
+
+              <button type="submit" class="btn btn--gold btn--block">Send Inquiry</button>
+              <div data-form-feedback hidden></div>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="padding-top: 0; border-top: none;">
+          <p>© 2026 Haven Properties. All rights reserved.</p>
+          <div style="display: flex; gap: 1.25rem;">
+            <a href="index.html">Home</a>
+            <a href="properties.html">Properties</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/property-details.js"></script>
+    <script src="js/forms.js"></script>
+  </body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Haven Properties</title>
+    <meta
+      name="description"
+      content="Contact Haven Properties for Lagos property inquiries, private viewings, or listing consultations."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a href="index.html" class="brand-logo" aria-label="Haven Properties Home">
+          <svg class="brand-logo__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <rect width="40" height="40" rx="8" fill="#0B192C" />
+            <path d="M10 28V16L20 9L30 16V28H24V20H16V28H10Z" stroke="#D4AF37" stroke-width="2" />
+            <rect x="18.5" y="22" width="3" height="6" fill="#D4AF37" />
+          </svg>
+          <span class="brand-logo__text">
+            <span class="brand-logo__name">HAVEN PROPERTIES</span>
+            <span class="brand-logo__tag">Lagos • Nigeria</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="list-property.html">List a Property</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html" class="is-active">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="properties.html" class="btn btn--primary btn--sm">Browse Homes</a>
+        </div>
+
+        <button
+          id="navToggle"
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobileMenu" class="mobile-menu">
+        <div class="mobile-menu__links">
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="list-property.html">List a Property</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html" class="is-active">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <span class="eyebrow">Get in Touch</span>
+          <h1 class="page-hero__title">Contact Haven Properties</h1>
+          <p class="page-hero__sub">
+            Reach our Lagos advisory desk to schedule a viewing or configure your business contact
+            channels in <code>js/config.js</code>.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container details-layout">
+          <div class="filter-panel" style="margin-bottom: 0;">
+            <h2 style="font-family: var(--font-display); font-size: 1.65rem; margin-bottom: 1.25rem;">
+              Send Us a Message
+            </h2>
+
+            <form class="form-stack" data-haven-inquiry-form novalidate>
+              <div class="form-field">
+                <label for="contactName">Full Name</label>
+                <input id="contactName" name="name" type="text" class="form-control" required />
+                <span class="form-error" data-error-for="name"></span>
+              </div>
+
+              <div class="grid-2" style="gap: 1rem;">
+                <div class="form-field">
+                  <label for="contactEmail">Email Address</label>
+                  <input id="contactEmail" name="email" type="email" class="form-control" required />
+                  <span class="form-error" data-error-for="email"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contactPhone">Phone Number</label>
+                  <input
+                    id="contactPhone"
+                    name="phone"
+                    type="tel"
+                    class="form-control"
+                    placeholder="+234..."
+                    required
+                  />
+                  <span class="form-error" data-error-for="phone"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contactMessage">Message</label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  rows="5"
+                  class="form-control"
+                  placeholder="Tell us what kind of property you are looking for or how we can help..."
+                  required
+                ></textarea>
+                <span class="form-error" data-error-for="message"></span>
+              </div>
+
+              <button type="submit" class="btn btn--gold">Send Message</button>
+              <div data-form-feedback hidden></div>
+            </form>
+          </div>
+
+          <aside class="sidebar-card">
+            <h3 style="font-family: var(--font-display); font-size: 1.35rem; margin-bottom: 1rem;">
+              Office & Channels (Placeholders)
+            </h3>
+
+            <div class="form-stack" style="gap: 1.15rem;">
+              <div>
+                <div class="spec-item__label">Business Phone (Placeholder)</div>
+                <a href="#" data-config-phone style="font-weight: 600; color: var(--navy-900);">
+                  +234 (0) 800 HAVEN NG [Placeholder]
+                </a>
+              </div>
+
+              <div>
+                <div class="spec-item__label">Business Email (Placeholder)</div>
+                <a href="#" data-config-email style="font-weight: 600; color: var(--navy-900);">
+                  inquiries@havenproperties-example.ng
+                </a>
+              </div>
+
+              <div>
+                <div class="spec-item__label">Lagos Office Address (Placeholder)</div>
+                <p data-config-address style="font-size: 0.94rem; color: var(--text-secondary);">
+                  Plot 14, Admiralty Way, Lekki Phase 1, Lagos, Nigeria (Placeholder Address)
+                </p>
+              </div>
+
+              <div>
+                <a
+                  href="#"
+                  data-whatsapp-link
+                  data-whatsapp-message="Hello Haven Properties, I would like to speak with an advisor."
+                  class="btn btn--whatsapp btn--block"
+                >
+                  Chat on WhatsApp
+                </a>
+              </div>
+
+              <div style="padding-top: 1rem; border-top: 1px solid var(--border-light);">
+                <div class="spec-item__label" style="margin-bottom: 0.5rem;">
+                  Social Media (Placeholders)
+                </div>
+                <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                  <a href="#instagram-placeholder" class="btn btn--outline btn--sm">Instagram</a>
+                  <a href="#linkedin-placeholder" class="btn btn--outline btn--sm">LinkedIn</a>
+                  <a href="#x-placeholder" class="btn btn--outline btn--sm">X / Twitter</a>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="padding-top: 0; border-top: none;">
+          <p>© 2026 Haven Properties. All rights reserved.</p>
+          <div style="display: flex; gap: 1.25rem;">
+            <a href="index.html">Home</a>
+            <a href="properties.html">Properties</a>
+            <a href="list-property.html">List a Property</a>
+            <a href="about.html">About</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/forms.js"></script>
+  </body>
+</html>
