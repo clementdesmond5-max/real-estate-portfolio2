@@ -21,7 +21,7 @@ window.HAVEN_PROPERTIES = [
       initials: 'CO',
     },
     images: [
-      'assets/images/prop-ikeja-mansion.jpg',
+      'assets/images/prop-ikoyi-villa.jpg',
       'assets/images/interior-living.jpg',
       'assets/images/interior-kitchen.jpg',
     ],
@@ -57,7 +57,7 @@ window.HAVEN_PROPERTIES = [
       initials: 'AN',
     },
     images: [
-      'assets/images/prop-lekki-duplex.jpg',
+      'assets/images/prop-ajah-terrace.jpg',
       'assets/images/interior-kitchen.jpg',
       'assets/images/interior-living.jpg',
     ],
@@ -129,7 +129,7 @@ window.HAVEN_PROPERTIES = [
       initials: 'FB',
     },
     images: [
-      'assets/images/prop-ikeja-mansion.jpg',
+      'assets/images/prop-ikoyi-villa.jpg',
       'assets/images/interior-living.jpg',
       'assets/images/interior-kitchen.jpg',
     ],
@@ -165,7 +165,7 @@ window.HAVEN_PROPERTIES = [
       initials: 'AN',
     },
     images: [
-      'assets/images/prop-lekki-duplex.jpg',
+      'assets/images/prop-ajah-terrace.jpg',
       'assets/images/interior-kitchen.jpg',
       'assets/images/interior-living.jpg',
     ],
@@ -237,7 +237,7 @@ window.HAVEN_PROPERTIES = [
       initials: 'TA',
     },
     images: [
-      'assets/images/prop-vi-apartment.jpg',
+      'assets/images/prop-vi-commercial.jpg',
       'assets/images/interior-living.jpg',
     ],
     description:
@@ -270,7 +270,7 @@ window.HAVEN_PROPERTIES = [
       initials: 'AN',
     },
     images: [
-      'assets/images/prop-vi-apartment.jpg',
+      'assets/images/prop-ikate-penthouse.jpg',
       'assets/images/interior-kitchen.jpg',
       'assets/images/interior-living.jpg',
     ],
